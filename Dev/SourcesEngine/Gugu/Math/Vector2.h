@@ -129,12 +129,7 @@ bool IsInBounds(const Vector2_t<T>& value, const Vector2_t<T>& min, const Vector
 template <typename T>
 bool DistanceCheck(const Vector2_t<T>& left, const Vector2_t<T>& right, float distance)
 {
-    if (std::abs(left.x - right.x) <= distance && std::abs(left.y - right.y) <= distance)
-    {
-        return LengthSquare(right - left) <= distance * distance;
-    }
-
-    return false;
+    return LengthSquare(right - left) <= distance * distance;
 }
 
 }   // namespace gugu

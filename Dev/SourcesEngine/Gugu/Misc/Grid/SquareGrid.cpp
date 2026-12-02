@@ -7,6 +7,7 @@
 ////////////////////////////////////////////////////////////////
 // Includes
 
+#include "Gugu/System/Container.h"
 #include "Gugu/Math/MathUtility.h"
 
 #include <array>
@@ -38,6 +39,29 @@ void SquareGrid::InitSquareGrid(int _iWidth, int _iHeight, float _fCellWidth, fl
 
     m_cellWidth = _fCellWidth;
     m_cellHeight = _fCellHeight;
+}
+
+Vector2i SquareGrid::CoordsFromIndex(size_t i) const
+{
+    return Vector2i((int)i % m_width, (int)i / m_width);
+}
+
+size_t SquareGrid::IndexFromCoords(int x, int y) const
+{
+    return IndexFromCoords(Vector2i(x, y));
+}
+
+size_t SquareGrid::IndexFromCoords(const gugu::Vector2i& coords) const
+{
+    return coords.x + coords.y * m_width;
+}
+
+size_t SquareGrid::TryGetIndexFromCoords(const gugu::Vector2i& coords) const
+{
+    if (coords.x < 0 || coords.x >= m_width || coords.y < 0 || coords.y >= m_height)
+        return system::InvalidIndex;
+
+    return IndexFromCoords(coords);
 }
 
 Vector2f SquareGrid::GetCellPosition(const Vector2i& coords) const

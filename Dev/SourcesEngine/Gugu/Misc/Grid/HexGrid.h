@@ -17,6 +17,7 @@ class HexGrid
 public:
 
     // TODO:
+    // - Unit tests.
     // - Use Vectors for all sizes, getters and ctor.
     // - IndexFromCoords, TryGetIndexFromCoords.
     // - CoordsFromIndex, TryCoordsFromIndex.

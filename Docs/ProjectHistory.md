@@ -1,7 +1,32 @@
 # Project History
 
-## Version 0.9 &nbsp; _(??/??/????)_ &nbsp; [Update ??/??/????]
+## Version 0.9 &nbsp; _(??/??/????)_ &nbsp; [Update 30/10/2025]
+Le jeu Tower of Pestilence a été publié sur cette version du moteur !
 - Bascule du moteur depuis SFML 2 vers SFML 3.
+- Editor: Version 0.4.
+- Ajout du Soundcue editor panel.
+- Update Soundcue : spatialisation, random pitch offset, random volume offset.
+- Ajout des MixerGroups.
+- Remplacement des resources Sound et Music par une ressource AudioClip.
+- Ajout d'un ImageSet Importer.
+- Datasheet editor : ajout du copy/paste sur les instances au sein des datasheets.
+- ManagerInputs : ajout des boutons de souris pour les InputEvents nommés.
+- ManagerResources : ajout de GetAllDatasheetsByType.
+- Animation Editor : ajout des controles ShowGround, Pivot et Bounds.
+- Animations : ajout d'un origin offset par defaut sur les AnimSets et les Animations, ajout de getters sur les timings de frame.
+- ElementSFDrawable : ajout de bounds parametrables.
+- Itération Grid : ajout d'un parametre Agent sur les algos de BFS.
+- Itération System : Utilisation de string_view dans des fonctions de path, ajout ExecuteCommand.
+- Ajout EnumFlag utility.
+- Ajout Vertex2 utility.
+- Itération Math : VectorFromAngle, int variants pour les fonctions de rounding.
+- Itération Random : GetRandomPointOnCircleEdge.
+- Itération DeltaTime : fonction IsZero, constante DeltaTime::Zero.
+- Itération String : renommage des fonctions dédiées aux float avec un suffixe f (ToStringf, StringNumberFormatf).
+- Intération Container : SetContains, MapContainsKey, MapTryGet variants, StdVectorRemoveIfNull, StdVectorDeleteIf, StdVectorDeleteAndRemoveIf.
+- Iteration sur la gestion du curseur souris (toggle entre system, sprite, imgui).
+- Logger : ajout de WriteInIDEConsole.
+- Désactivation complète du code de tracing sur la macro GUGU_NO_TRACE.
 - Mise à jour SFML 3.0.2.
 - Mise à jour ImGui 1.91.6 (docking).
 - Mise à jour ImGui-SFML 3.0.

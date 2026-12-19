@@ -1,31 +1,46 @@
 # Project History
 
-## Version 0.9 &nbsp; _(??/??/????)_ &nbsp; [Update 30/10/2025]
+## Version 0.9 &nbsp; _(??/??/????)_ &nbsp; [Update 16/12/2026]
 Le jeu Tower of Pestilence a été publié sur cette version du moteur !
 - Bascule du moteur depuis SFML 2 vers SFML 3.
 - Editor: Version 0.4.
 - Ajout du Soundcue editor panel.
-- Update Soundcue : spatialisation, random pitch offset, random volume offset.
+- Update Soundcue : spatialisation, random pitch range, random volume range, cooldown, priority.
 - Ajout des MixerGroups.
+- Ajout d'une fonction de calcul du volume via une courbe exponentielle à la place d'un calcul linéaire.
 - Remplacement des resources Sound et Music par une ressource AudioClip.
+- Window : gestion du recreate au runtime, ajout d'un WindowState (Windowed, Fullscreen).
 - Ajout d'un ImageSet Importer.
+- Nouvelle ressource LocalizationTable, nouveau type LocalizedString.
+- Datasheets : ajout de l'import/export de strings localisées.
 - Datasheet editor : ajout du copy/paste sur les instances au sein des datasheets.
-- ManagerInputs : ajout des boutons de souris pour les InputEvents nommés.
+- ManagerInputs : gestion des scancodes clavier, ajout des boutons de souris pour les InputEvents nommés.
 - ManagerResources : ajout de GetAllDatasheetsByType.
 - Animation Editor : ajout des controles ShowGround, Pivot et Bounds.
-- Animations : ajout d'un origin offset par defaut sur les AnimSets et les Animations, ajout de getters sur les timings de frame.
+- Animations : ajout d'un origin offset par defaut sur les AnimSets et les Animations, ajout de getters sur les timings de frame, ajout d'une option pour utiliser le scaled/unscaled time.
+- ParticleSystem : ajout d'un setting pour utiliser une simple texture au lieu d'un imageset, ajout des fonctions runtime SetEmitterRadius/InnerRadius.
+- Element : renommage de GetTopParent en GetTopAncestor, ajout de HasAncestor.
+- ElementText : ajout de getters pour tous les paramètres.
+- ElementSpriteGroup : ajout de UpdateItemsColor, ajout de RemoveItem et DeleteItem, prise en charge du rendu des children elements.
 - ElementSFDrawable : ajout de bounds parametrables.
-- Itération Grid : ajout d'un parametre Agent sur les algos de BFS.
+- ElementList : add ScrollToItem method, add item spacing.
+- Ajout du BlendMode sur ElementSprite, ElementText, ElementSpriteGroup, ElementTileMap, ElementSFDrawable, ParticleSystem.
+- ElementEventHandler : ajout des events RightMousePressed/Released.
+- Ajout de LateUpdate sur State et StateMachine.
+- Grid : ajout d'un parametre Agent sur les algos de BFS, usage de caches static, ajout des méthodes CoordsFromIndex et IndexFromCoords.
+- Camera : ajout de WorldToScreenPosition, renommage de GetPickedPosition en ScreenToWorldPosition.
 - Itération System : Utilisation de string_view dans des fonctions de path, ajout ExecuteCommand.
+- Time : Refactor des fonctions de timestamp en versions local et utc avec parametre de format, ajout d'une variation du timestamp sous forme numérique yyyymmddhhmmss000, ajout de GetElapsedSeconds.
 - Ajout EnumFlag utility.
 - Ajout Vertex2 utility.
 - Itération Math : VectorFromAngle, int variants pour les fonctions de rounding.
-- Itération Random : GetRandomPointOnCircleEdge.
+- Itération Random : remplacement de rand (C) par les utilitaires C++11, ajout de GetRandomPointOnCircleEdge.
 - Itération DeltaTime : fonction IsZero, constante DeltaTime::Zero.
-- Itération String : renommage des fonctions dédiées aux float avec un suffixe f (ToStringf, StringNumberFormatf).
-- Intération Container : SetContains, MapContainsKey, MapTryGet variants, StdVectorRemoveIfNull, StdVectorDeleteIf, StdVectorDeleteAndRemoveIf.
+- Itération String : renommage des fonctions dédiées aux float avec un suffixe f (ToStringf, StringNumberFormatf), update des variants bool de ToString et FromString pour passer par true/false au lieu de 1/0, refactor de FromString en variations FromString (return default) et TryFromString (return bool).
+- Intération Container : SetContains, MapContainsKey, MapTryGet variants, StdVectorRemoveIfNull, StdVectorDeleteIf, StdVectorDeleteAndRemoveIf, StdVectorDeleteAndRemoveAt.
 - Iteration sur la gestion du curseur souris (toggle entre system, sprite, imgui).
 - Logger : ajout de WriteInIDEConsole.
+- Remplacement de plusieurs "const" par "inline constexpr".
 - Désactivation complète du code de tracing sur la macro GUGU_NO_TRACE.
 - Mise à jour SFML 3.0.2.
 - Mise à jour ImGui 1.91.6 (docking).

@@ -21,7 +21,7 @@ Le jeu Tower of Pestilence a été publié sur cette version du moteur !
 - ParticleSystem : ajout d'un setting pour utiliser une simple texture au lieu d'un imageset, ajout des fonctions runtime SetEmitterRadius/InnerRadius.
 - Element : renommage de GetTopParent en GetTopAncestor, ajout de HasAncestor.
 - ElementText : ajout de getters pour tous les paramètres.
-- ElementSpriteGroup : ajout de UpdateItemsColor, ajout de RemoveItem et DeleteItem, prise en charge du rendu des children elements.
+- ElementSpriteGroup : ajout de UpdateItemsColor, ajout de RemoveItem et DeleteItem, prise en charge du rendu des elements enfants des items.
 - ElementSFDrawable : ajout de bounds parametrables.
 - ElementList : add ScrollToItem method, add item spacing.
 - Ajout du BlendMode sur ElementSprite, ElementText, ElementSpriteGroup, ElementTileMap, ElementSFDrawable, ParticleSystem.

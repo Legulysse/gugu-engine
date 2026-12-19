@@ -1,6 +1,6 @@
 # Project History
 
-## Version 0.9 &nbsp; _(??/??/????)_ &nbsp; [Update 16/12/2026]
+## Version 0.9 &nbsp; _(19/12/2026)_
 Le jeu Tower of Pestilence a été publié sur cette version du moteur !
 - Bascule du moteur depuis SFML 2 vers SFML 3.
 - Editor: Version 0.4.

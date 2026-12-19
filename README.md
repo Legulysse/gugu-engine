@@ -1,4 +1,4 @@
-# gugu::Engine 0.9.0-dev
+# gugu::Engine 0.9.0
 [![License: Zlib](https://img.shields.io/badge/License-Zlib-lightgrey.svg)](https://opensource.org/licenses/Zlib)
 ![No AI](https://img.shields.io/badge/No%20AI-gray)
 

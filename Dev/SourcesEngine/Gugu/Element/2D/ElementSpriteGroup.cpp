@@ -182,13 +182,14 @@ void ElementSpriteGroup::RenderImpl(RenderPass& _kRenderPass, const sf::Transfor
 {
     // TODO: maybe need a parameter to bypass this check ? or an option for auto-bounds ?
     sf::FloatRect kGlobalTransformed = _kTransformSelf.transformRect(sf::FloatRect(Vector2::Zero_f, m_size));
-    if (_kRenderPass.rectViewport.findIntersection(kGlobalTransformed))
+    if (m_texture && m_texture->GetSFTexture()
+        && _kRenderPass.rectViewport.findIntersection(kGlobalTransformed))
     {
         if (m_vertices.getVertexCount() > 0)
         {
             sf::RenderStates states;
             states.transform = _kTransformSelf;
-            states.texture = m_texture ? m_texture->GetSFTexture() : nullptr;
+            states.texture = m_texture->GetSFTexture();
             states.blendMode = m_blendMode;
             _kRenderPass.target->draw(m_vertices, states);
 
